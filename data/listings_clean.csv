@@ -1,0 +1,6 @@
+Listing_ID,Address,City,State,Zip,Property_Type,Price,Area_sqft,Agent_ID,Listed_Date
+1,123 Main St,Springfield,IL,62701,Single Family Home,250000,2000,101,2023-01-15
+2,456 Elm St,Springfield,IL,62702,Condo,180000,1200,102,2023-02-20
+3,789 Oak St,Springfield,IL,62703,Townhouse,220000,1500,101,2023-03-10
+4,321 Pine St,Springfield,IL,62704,Single Family Home,300000,2500,103,2023-04-05
+5,654 Maple St,Springfield,IL,62705,Condo,200000,1300,102,2023-05-15

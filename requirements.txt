@@ -1,0 +1,6 @@
+pandas
+SQLAlchemy
+streamlit
+plotly
+matplotlib
+numpy

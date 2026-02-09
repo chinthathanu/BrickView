@@ -1,0 +1,6 @@
+Buyer_ID,Sale_ID,Buyer_Type,Payment_Mode,Loan_Taken,Loan_Provider,Loan_Amount
+1,101,Investor,Loan,True,Bank A,250000
+2,102,End User,Cash,False,,0
+3,103,Investor,Loan,True,Bank B,300000
+4,104,End User,Loan,True,Bank C,200000
+5,105,Investor,Cash,False,,0
